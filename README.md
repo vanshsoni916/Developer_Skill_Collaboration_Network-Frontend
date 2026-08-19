@@ -96,3 +96,4 @@ All routes except `/login` and `/signup` are protected — an unauthenticated vi
 ## Live demo
 
 - **Hosted app:** https://developer-skill-collaboration-netwo.vercel.app/
+- **Short Video:** https://www.loom.com/share/9e2e67d66ae24990988273a14a870c42
