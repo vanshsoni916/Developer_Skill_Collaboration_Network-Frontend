@@ -85,3 +85,14 @@ All routes except `/login` and `/signup` are protected — an unauthenticated vi
 - Skill search results are visually distinguished by match type (direct vs. indirect/2-hop), making the underlying graph traversal legible to a non-technical viewer, not just functionally correct.
 - The shortest-path result on the Connect page renders the actual traversal — alternating node "pills" and relationship-type labels — so the graph structure Cypher found is visible, not just a final answer.
 - Buttons use solid, high-contrast color pairs (e.g. `bg-blue-600 text-white`) rather than low-contrast ghost styles, and interactive elements use generous padding for touch targets — checked on a narrow mobile viewport, not just desktop.
+
+```markdown
+![Developers list](./screenshots/developers-list.png)
+![Developer profile](./screenshots/developer-profile.png)
+![Skill search](./screenshots/search_result.png)
+![Shortest Path](./screenshots/connect_result.png)
+```
+
+## Live demo
+
+- **Hosted app:** https://developer-skill-collaboration-netwo.vercel.app/
