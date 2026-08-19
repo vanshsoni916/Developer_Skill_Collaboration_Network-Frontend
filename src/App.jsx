@@ -1,5 +1,5 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
-import { useAuth } from './context/AuthContext';
+import { useAuth } from './context/AuthContext.jsx';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
 import Developers from './pages/Developers';
